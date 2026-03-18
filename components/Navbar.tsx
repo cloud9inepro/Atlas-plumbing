@@ -33,8 +33,8 @@ export default function Navbar() {
       <div className="fixed top-0 left-0 right-0 z-50 bg-red-700 text-white text-xs sm:text-sm py-2 px-4 flex items-center justify-center gap-2">
         <AlertTriangle size={14} />
         <span>Plumbing Emergency? Call us now —</span>
-        <a href="tel:+19722438051" className="font-bold underline underline-offset-2">
-          (972) 243-8051
+        <a href="tel:+14408653973" className="font-bold underline underline-offset-2">
+           (440) 865-3973
         </a>
       </div>
 
@@ -82,7 +82,7 @@ export default function Navbar() {
             className="hidden md:flex items-center gap-2 bg-green-800 hover:bg-green-900 text-white text-sm font-semibold px-4 py-2 rounded-full transition-all"
           >
             <Phone size={15} />
-            (972) 243-8051
+             (440) 865-3973
           </a>
 
           {/* Mobile Menu Button */}
@@ -113,7 +113,7 @@ export default function Navbar() {
                 </button>
               ))}
               <a
-                href="tel:+19722438051"
+                href="tel:+1 440-865-3973"
                 className="mt-4 flex items-center justify-center gap-2 bg-green-800 text-white font-semibold py-3 rounded-full"
               >
                 <Phone size={15} />

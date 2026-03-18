@@ -119,23 +119,23 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <Phone size={16} className="text-yellow-400 shrink-0 mt-0.5" />
                 <a
-                  href="tel:+19722438051"
+                  href="tel:+1 440-865-3973"
                   className="text-green-300 hover:text-white text-sm transition-colors"
                 >
-                  (972) 243-8051
+                  (440) 865-3973
                 </a>
               </div>
               <div className="flex items-start gap-3">
                 <Clock size={16} className="text-yellow-400 shrink-0 mt-0.5" />
                 <p className="text-green-300 text-sm">
-                  Monday – Friday: 8:00 AM – 5:00 PM
+                  24/7 Emergency Service Available
                 </p>
               </div>
             </div>
 
             {/* CTA */}
             <a
-              href="tel:+19722438051"
+              href="tel:+1 440-865-3973"
               className="mt-2 inline-flex items-center justify-center gap-2 bg-yellow-500 hover:bg-yellow-400 text-green-950 font-bold px-6 py-3 rounded-full text-sm transition-all"
             >
               <Phone size={15} />
@@ -152,7 +152,7 @@ export default function Footer() {
             © {new Date().getFullYear()} Atlas Plumbing & Heating Co. All rights reserved.
           </p>
           <p className="text-green-400 text-xs">
-            Serving Dallas, TX · Harry Hines · Uptown · Deep Ellum & Surrounding Areas
+            Serving CA & Surrounding Areas
           </p>
         </div>
       </div>

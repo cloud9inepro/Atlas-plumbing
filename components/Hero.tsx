@@ -71,7 +71,7 @@ export default function Hero() {
           className="inline-flex items-center gap-2 border border-yellow-500/50 text-yellow-400 text-sm font-semibold px-4 py-1.5 rounded-full mb-6"
         >
           <Shield size={14} />
-          Family Owned · Licensed & Insured · Dallas, TX
+           · Licensed & Insured · 
         </motion.div>
 
         {/* Heading */}
@@ -92,7 +92,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-lg sm:text-xl text-green-200 max-w-2xl mx-auto mb-10"
         >
-          Atlas Plumbing & Heating Co has been serving Dallas homeowners and
+          Atlas Plumbing  has been serving homeowners and
           businesses with quality, integrity, and care. No surprises — just
           honest work done right.
         </motion.p>
@@ -109,7 +109,7 @@ export default function Hero() {
             className="flex items-center gap-2 bg-yellow-500 hover:bg-yellow-400 text-green-950 font-bold px-8 py-4 rounded-full text-lg transition-all shadow-lg hover:scale-105"
           >
             <Phone size={20} />
-            Call Now — (972) 243-8051
+            Call Now —  (440)-865-3973
           </a>
           <a
             href="#services"

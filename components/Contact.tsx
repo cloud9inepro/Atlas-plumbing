@@ -199,11 +199,11 @@ export default function Contact() {
                 will dispatch a technician as soon as possible.
               </p>
               <a
-                href="tel:+19722438051"
+                href="tel:+1 440-865-3973"
                 className="inline-flex items-center gap-2 bg-yellow-500 hover:bg-yellow-400 text-green-950 font-bold px-6 py-3 rounded-full transition-all"
               >
                 <Phone size={18} />
-                (972) 243-8051
+                 (440) 865-3973
               </a>
             </div>
 
@@ -218,7 +218,7 @@ export default function Contact() {
                     Location
                   </p>
                   <p className="text-sm text-gray-500">
-                    11311 Harry Hines Blvd ste 505, Dallas, TX 75229
+                    1308 west 40th st, Lorain, OH, United States, 44107
                   </p>
                 </div>
               </div>
@@ -231,7 +231,7 @@ export default function Contact() {
                     Working Hours
                   </p>
                   <p className="text-sm text-gray-500">
-                    Monday – Friday: 8:00 AM – 5:00 PM
+                    24/7 Emergency Service Available
                   </p>
                 </div>
               </div>
@@ -245,7 +245,7 @@ export default function Contact() {
                     href="tel:+19722438051"
                     className="text-sm text-green-700 hover:underline"
                   >
-                    (972) 243-8051
+                     (440) 865-3973
                   </a>
                 </div>
               </div>

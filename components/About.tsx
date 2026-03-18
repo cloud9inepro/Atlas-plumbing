@@ -4,9 +4,9 @@ import { motion } from "framer-motion";
 import { CheckCircle, MapPin, Phone, Clock, Award, Users, ThumbsUp } from "lucide-react";
 
 const highlights = [
-  "Family owned and operated since founding",
+  // "Family owned and operated since founding",
   "Licensed and fully insured plumbing professionals",
-  "Serving all Dallas neighborhoods and surrounding areas",
+  "Serving  neighborhoods and surrounding areas",
   "Transparent pricing with no hidden fees",
   "Same-day service available for urgent issues",
   "Advanced diagnostic tools for accurate repairs",
@@ -36,12 +36,12 @@ export default function About() {
               Who We Are
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mt-2 mb-6">
-              A Dallas Institution <br />
+              An Institution <br />
               <span className="text-green-800">Built on Integrity</span>
             </h2>
             <p className="text-gray-500 leading-relaxed mb-6">
-              Atlas Plumbing & Heating Co is a family-owned business that has
-              been serving the Dallas community with honest, high-quality
+              Atlas Plumbing  has
+              been serving with honest, high-quality
               plumbing and heating services. Founded by Sonny Friedman, Atlas
               has built a reputation for doing the job right the first time —
               every time.
@@ -121,7 +121,7 @@ export default function About() {
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Address</p>
                   <p className="text-sm text-gray-500">
-                    11311 Harry Hines Blvd ste 505, Dallas, TX 75229
+                    1308 west 40th st, Lorain, OH, United States, 44107
                   </p>
                 </div>
               </div>
@@ -130,10 +130,10 @@ export default function About() {
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Phone</p>
                   <a
-                    href="tel:+19722438051"
+                    href="tel:+1 440-865-3973"
                     className="text-sm text-green-700 hover:underline"
                   >
-                    (972) 243-8051
+                    (440) 865-3973
                   </a>
                 </div>
               </div>
@@ -142,7 +142,7 @@ export default function About() {
                 <div>
                   <p className="text-sm font-semibold text-gray-800">Hours</p>
                   <p className="text-sm text-gray-500">
-                    Monday – Friday: 8:00 AM – 5:00 PM
+                     24/7 Emergency Service Available
                   </p>
                 </div>
               </div>
@@ -155,7 +155,7 @@ export default function About() {
                 Atlas.&rdquo;
               </p>
               <p className="text-yellow-400 text-xs font-semibold">
-                — Verified Google Review
+                — Verified  Review
               </p>
             </div>
           </motion.div>

@@ -172,14 +172,14 @@ export default function Reviews() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center mt-10"
         >
-          <a
+          {/* <a
             href="https://maps.google.com"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 border-2 border-green-800 text-green-800 hover:bg-green-800 hover:text-white font-bold px-8 py-4 rounded-full transition-all"
           >
             See All 210+ Reviews on Google
-          </a>
+          </a> */}
         </motion.div>
       </div>
     </section>
